@@ -15,6 +15,7 @@ public class Main {
         myFamily.add(new Person("David", "Livingstone", 88));
         myFamily.add(new Person("Cecil", "Rhodes", 69));
         myFamily.add(new Person("Wilheim", "De Beers", 73));
+        myFamily.add(new Person("Harry", "Mountbatten", 73));
 
         Collections.sort(myFamily);
         System.out.println(myFamily);
