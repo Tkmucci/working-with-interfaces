@@ -10,13 +10,14 @@ public class Main {
 
         List<Person> myFamily = new ArrayList<>();
 
-        myFamily.add(new Person("Lil", "Bro", 20));
-        myFamily.add(new Person("Lovely", "Mother", 45));
-        myFamily.add(new Person("Best", "Dad", 50));
-        myFamily.add(new Person("Lil", "Cousin", 19));
-        myFamily.add(new Person("Me", "Myself", 23));
+        myFamily.add(new Person("Elizabeth", "Windsor", 90));
+        myFamily.add(new Person("Charles", "Mountbatten", 79));
+        myFamily.add(new Person("David", "Livingstone", 88));
+        myFamily.add(new Person("Cecil", "Rhodes", 69));
+        myFamily.add(new Person("Wilheim", "De Beers", 73));
 
         Collections.sort(myFamily);
+        System.out.println(myFamily);
 
     }
 
